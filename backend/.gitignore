@@ -3,8 +3,16 @@
 # Python or FastAPI related
 __pycache__/
 *.pyc
+/to-do-backend/
+/tracker/build/
+/tracker/dist/
+*.zip
+*.exe
 
 # env files
+*.env
+.env*
+!*.env.example
 /api/.env
 /tracker/.env
 /tracker/tracker/.env
